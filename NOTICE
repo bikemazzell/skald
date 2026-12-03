@@ -1,0 +1,13 @@
+Skald uses Fluid Speech Pro by FluidVoice under CC BY 4.0.
+https://huggingface.co/FluidVoice-Labs/fluid-speech-pro-onnx
+
+Skald uses Silero VAD under the MIT License.
+https://github.com/snakers4/silero-vad
+
+Skald uses Supertonic 3 weights under OpenRAIL-M.
+https://github.com/supertone-inc/supertonic
+
+Skald uses sherpa-onnx under Apache 2.0.
+https://github.com/k2-fsa/sherpa-onnx
+
+These licenses apply to their respective models and libraries.

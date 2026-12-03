@@ -1,0 +1,5 @@
+.gradle/
+.kotlin/
+build/
+app/libs/sherpa-onnx-2.0.1.aar
+local.properties

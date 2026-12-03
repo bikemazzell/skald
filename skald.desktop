@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Skald
+Comment=Offline dictation and speech
+Exec=skald gui
+Terminal=false
+Categories=Utility;Audio;
